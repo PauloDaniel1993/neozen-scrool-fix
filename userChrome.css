@@ -1,0 +1,43 @@
+/* NeoZen Scroll Fix
+ *
+ * Neo Zen gives expanded tab groups a fixed max-height and `overflow: scroll`,
+ * but recent Zen sidebar behavior can still send wheel events to the outer
+ * vertical tab column. Keep the Neo Zen sizing while making each expanded
+ * group its own vertical scroll container.
+ */
+
+#navigator-toolbox:not([zen-sidebar-expanded="true"])
+  #tabbrowser-tabs[orient="vertical"]
+  tab-group:not([split-view-group]):not([collapsed]) {
+  max-height: 210px !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  overscroll-behavior-y: contain !important;
+  scrollbar-width: thin !important;
+  min-height: 0 !important;
+}
+
+#navigator-toolbox[zen-sidebar-expanded="true"]
+  #tabbrowser-tabs[orient="vertical"]
+  tab-group:not([split-view-group]):not([collapsed]) {
+  max-height: 255px !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  overscroll-behavior-y: contain !important;
+  scrollbar-width: thin !important;
+  min-height: 0 !important;
+}
+
+#navigator-toolbox
+  #tabbrowser-tabs[orient="vertical"]
+  tab-group:not([split-view-group]):not([collapsed])
+  > .tab-group-label-container {
+  flex: 0 0 auto !important;
+}
+
+#navigator-toolbox
+  #tabbrowser-tabs[orient="vertical"]
+  tab-group:not([split-view-group]):not([collapsed])
+  > tab {
+  flex: 0 0 auto !important;
+}

@@ -1,0 +1,16 @@
+{
+  "id": "zz-neozen-scroll-fix",
+  "name": "NeoZen Scroll Fix",
+  "description": "Fixes Neo Zen tab groups so overflowing groups scroll inside the group instead of scrolling the whole tab column.",
+  "homepage": "https://github.com/pdc18/NeoZen-Scrool-Fix",
+  "author": "pdc18",
+  "version": "1.0.0",
+  "style": {
+    "chrome": "userChrome.css",
+    "content": ""
+  },
+  "preferences": "",
+  "tags": ["tabs", "tab groups", "neo zen", "scroll"],
+  "fork": ["zen"],
+  "no-updates": true
+}
