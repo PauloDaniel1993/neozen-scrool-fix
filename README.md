@@ -12,6 +12,8 @@ Install this folder/repository as a Sine mod.
 
 The mod id is `zz-neozen-scroll-fix` so Sine loads it after `Neo-Zen` and other tab mods. That lets the override win without editing Neo Zen directly.
 
+Mouse-wheel and trackpad scrolling require the included `wheel-fix.uc.mjs` userscript. If you install this from a local folder or external repo, Sine may block that script while `sine.allow-unsafe-js` is disabled. In that case, enable unsafe JS for Sine or install it through a trusted Sine marketplace source.
+
 ## Notes
 
 - Requires Zen Browser with vertical tabs.

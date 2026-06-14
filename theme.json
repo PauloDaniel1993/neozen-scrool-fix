@@ -9,6 +9,12 @@
     "chrome": "userChrome.css",
     "content": ""
   },
+  "scripts": {
+    "wheel-fix.uc.mjs": {
+      "include": ["chrome://browser/content/browser.xhtml"],
+      "loadOrder": 100
+    }
+  },
   "preferences": "",
   "tags": ["tabs", "tab groups", "neo zen", "scroll"],
   "fork": ["zen"],
